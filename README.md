@@ -29,4 +29,4 @@ If the dashboard shows grey code instead of the journal: Settings → Community 
 
 ## Want an AI agent to run it for you
 
-The setup prompt in this project (`SETUP-PROMPT.md`) installs everything, configures your account, and writes the agent instruction files. Paste it into Claude Code, Codex, or OpenCode.
+A one-shot setup prompt that installs Obsidian, this vault, the dashboard plugins and an agent inside the vault — then configures the account — is available from the vault's maintainer. Paste it into Claude Code, Codex, or OpenCode.
