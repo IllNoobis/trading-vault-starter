@@ -12,7 +12,7 @@ More of what the dashboard does:
 - **Mindset** — P&L by mood, by sleep and by how well you followed your plan.
 - **Share image** — one-click image of the stats for the current filters and date range, with an option to hide $ amounts.
 
-It is free, it runs on your computer, and your trades never leave it.
+It is free, it runs on your computer, and your trade files stay in your vault folder — unless you choose to share them with an AI agent or a cloud sync.
 
 **Vault built by CMNEY.** Community: [ZanshinFlow Discord](https://discord.gg/je8FxF8Cr5).
 
